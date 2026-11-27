@@ -1,9 +1,11 @@
-# Copy this file to `.dev.vars` (gitignored) for local `wrangler dev` runs.
-# Real Vocably project values already live in the Flutter repo's own
-# `.env` (tools/vocab_import) — copy the same OPENAI_API_KEY here so both
-# the import pipeline and this Worker call the same account during dev.
+# Copy this file to `.dev.vars` (gitignored) for local `wrangler dev` runs,
+# then put YOUR key in `.dev.vars` only.
 #
-# In production, this is never a file — it's set with:
+# NEVER put a real key in this file: it is committed and the repository is
+# public. A real key once committed here (2026-08-28) leaked and was abused.
+# Use a separate, spend-capped dev key, not the production Worker key.
+#
+# In production, this is never a file - it's set with:
 #   npx wrangler secret put OPENAI_API_KEY
 
-OPENAI_API_KEY=sk-replace-with-real-key
+OPENAI_API_KEY=
